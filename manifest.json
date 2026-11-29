@@ -2237,10 +2237,10 @@
         },
         "quince_block": {
             "repository": "quinceproject/quince_block",
-            "version": "0.1.5",
-            "package": "https://github.com/quinceproject/quince_block/releases/download/v0.1.5/quince_block.zip",
-            "sha256": "1e2b75365a31eb2dc2913b8ab38e566f8111586559d035abd6ef49a6a109c3b8",
-            "notes": "https://github.com/quinceproject/quince_block/releases/tag/v0.1.5"
+            "version": "0.1.6",
+            "package": "https://github.com/quinceproject/quince_block/releases/download/v0.1.6/quince_block.zip",
+            "sha256": "8e68103887e8f5e4424d39afdcb3ad0e89c0bc821c39d05e288b1d36c771b09f",
+            "notes": "https://github.com/quinceproject/quince_block/releases/tag/v0.1.6"
         },
         "quince_blog": {
             "repository": "quinceproject/quince_blog",
