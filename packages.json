@@ -1113,6 +1113,24 @@
             }
         },
         "quinceproject/engine": {
+            "0.10.29": {
+                "name": "quinceproject/engine",
+                "version": "0.10.29",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_engine",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_engine"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.29/quince_engine.zip"
+                },
+                "time": "2026-11-29T14:52:41Z"
+            },
             "0.10.28": {
                 "name": "quinceproject/engine",
                 "version": "0.10.28",
@@ -3267,7 +3285,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-11-29T14:13:10Z"
+                "time": "2026-11-29T14:52:41Z"
             }
         },
         "quinceproject/recaptcha": {
@@ -3896,6 +3914,24 @@
             }
         },
         "quinceproject/theme": {
+            "0.1.44": {
+                "name": "quinceproject/theme",
+                "version": "0.1.44",
+                "type": "prestashop-theme",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince/releases/download/v0.1.44/quince.zip"
+                },
+                "time": "2026-11-29T14:52:36Z"
+            },
             "0.1.43": {
                 "name": "quinceproject/theme",
                 "version": "0.1.43",
