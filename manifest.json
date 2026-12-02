@@ -2251,10 +2251,10 @@
         },
         "quince_cmp": {
             "repository": "quinceproject/quince_cmp",
-            "version": "0.4.9",
-            "package": "https://github.com/quinceproject/quince_cmp/releases/download/v0.4.9/quince_cmp.zip",
-            "sha256": "edda981ca343fa5634db6d218a1a052045342aa515a1694f487f641dda9ea6fa",
-            "notes": "https://github.com/quinceproject/quince_cmp/releases/tag/v0.4.9"
+            "version": "0.4.10",
+            "package": "https://github.com/quinceproject/quince_cmp/releases/download/v0.4.10/quince_cmp.zip",
+            "sha256": "d167e0f26c62a02db36fb9d696291775a6becd62eda382e58f7c2bd3a6780765",
+            "notes": "https://github.com/quinceproject/quince_cmp/releases/tag/v0.4.10"
         },
         "quince_contacts": {
             "repository": "quinceproject/quince_contacts",
