@@ -1113,6 +1113,24 @@
             }
         },
         "quinceproject/engine": {
+            "0.10.30": {
+                "name": "quinceproject/engine",
+                "version": "0.10.30",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_engine",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_engine"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.30/quince_engine.zip"
+                },
+                "time": "2026-12-02T19:05:47Z"
+            },
             "0.10.29": {
                 "name": "quinceproject/engine",
                 "version": "0.10.29",
@@ -3305,7 +3323,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-02T15:48:27Z"
+                "time": "2026-12-02T19:05:47Z"
             }
         },
         "quinceproject/recaptcha": {
