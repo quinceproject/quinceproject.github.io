@@ -3269,9 +3269,9 @@
             }
         },
         "quinceproject/quince": {
-            "2026.12.01": {
+            "2026.12.02": {
                 "name": "quinceproject/quince",
-                "version": "2026.12.01",
+                "version": "2026.12.02",
                 "type": "metapackage",
                 "description": "Quince Engine, the Quince theme and every Quince module",
                 "license": [
@@ -3305,7 +3305,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-01T10:52:49Z"
+                "time": "2026-12-02T15:25:09Z"
             }
         },
         "quinceproject/recaptcha": {
@@ -3934,6 +3934,24 @@
             }
         },
         "quinceproject/theme": {
+            "0.1.52": {
+                "name": "quinceproject/theme",
+                "version": "0.1.52",
+                "type": "prestashop-theme",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince/releases/download/v0.1.52/quince.zip"
+                },
+                "time": "2026-12-02T15:25:09Z"
+            },
             "0.1.51": {
                 "name": "quinceproject/theme",
                 "version": "0.1.51",
