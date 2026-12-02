@@ -2400,10 +2400,10 @@
     "themes": {
         "quince": {
             "repository": "quinceproject/quince",
-            "version": "0.1.52",
-            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.52/quince.zip",
-            "sha256": "5ae97f79f3f69551a5897432b72d103f3e5df3c73a7d0db3abeafed242056d78",
-            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.52"
+            "version": "0.1.53",
+            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.53/quince.zip",
+            "sha256": "741b61148f7f64ff292f672ba1a97ee2eaa76a4a50815e91a967f415d75a46d4",
+            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.53"
         }
     }
 }
