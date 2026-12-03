@@ -367,6 +367,24 @@
             }
         },
         "quinceproject/cmp": {
+            "0.6.1": {
+                "name": "quinceproject/cmp",
+                "version": "0.6.1",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_cmp",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_cmp"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_cmp/releases/download/v0.6.1/quince_cmp.zip"
+                },
+                "time": "2026-12-03T22:01:33Z"
+            },
             "0.6.0": {
                 "name": "quinceproject/cmp",
                 "version": "0.6.0",
@@ -2781,6 +2799,24 @@
             }
         },
         "quinceproject/notifuse": {
+            "0.2.1": {
+                "name": "quinceproject/notifuse",
+                "version": "0.2.1",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_notifuse",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_notifuse"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_notifuse/releases/download/v0.2.1/quince_notifuse.zip"
+                },
+                "time": "2026-12-03T22:01:45Z"
+            },
             "0.2.0": {
                 "name": "quinceproject/notifuse",
                 "version": "0.2.0",
@@ -3467,7 +3503,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-03T21:46:36Z"
+                "time": "2026-12-03T22:01:45Z"
             }
         },
         "quinceproject/recaptcha": {
