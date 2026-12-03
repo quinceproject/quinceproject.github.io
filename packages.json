@@ -367,6 +367,24 @@
             }
         },
         "quinceproject/cmp": {
+            "0.5.1": {
+                "name": "quinceproject/cmp",
+                "version": "0.5.1",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_cmp",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_cmp"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_cmp/releases/download/v0.5.1/quince_cmp.zip"
+                },
+                "time": "2026-12-03T13:56:34Z"
+            },
             "0.5.0": {
                 "name": "quinceproject/cmp",
                 "version": "0.5.0",
@@ -3377,7 +3395,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-03T13:27:07Z"
+                "time": "2026-12-03T13:56:34Z"
             }
         },
         "quinceproject/recaptcha": {
@@ -4006,6 +4024,24 @@
             }
         },
         "quinceproject/theme": {
+            "0.1.59": {
+                "name": "quinceproject/theme",
+                "version": "0.1.59",
+                "type": "prestashop-theme",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince/releases/download/v0.1.59/quince.zip"
+                },
+                "time": "2026-12-03T13:56:30Z"
+            },
             "0.1.58": {
                 "name": "quinceproject/theme",
                 "version": "0.1.58",
