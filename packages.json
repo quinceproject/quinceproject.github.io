@@ -367,6 +367,24 @@
             }
         },
         "quinceproject/cmp": {
+            "0.6.0": {
+                "name": "quinceproject/cmp",
+                "version": "0.6.0",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_cmp",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_cmp"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_cmp/releases/download/v0.6.0/quince_cmp.zip"
+                },
+                "time": "2026-12-03T21:45:32Z"
+            },
             "0.5.1": {
                 "name": "quinceproject/cmp",
                 "version": "0.5.1",
@@ -2763,6 +2781,24 @@
             }
         },
         "quinceproject/notifuse": {
+            "0.2.0": {
+                "name": "quinceproject/notifuse",
+                "version": "0.2.0",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_notifuse",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_notifuse"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_notifuse/releases/download/v0.2.0/quince_notifuse.zip"
+                },
+                "time": "2026-12-03T21:46:07Z"
+            },
             "0.1.0": {
                 "name": "quinceproject/notifuse",
                 "version": "0.1.0",
@@ -3431,7 +3467,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-03T19:25:30Z"
+                "time": "2026-12-03T21:46:36Z"
             }
         },
         "quinceproject/recaptcha": {
@@ -4060,6 +4096,24 @@
             }
         },
         "quinceproject/theme": {
+            "0.1.61": {
+                "name": "quinceproject/theme",
+                "version": "0.1.61",
+                "type": "prestashop-theme",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince/releases/download/v0.1.61/quince.zip"
+                },
+                "time": "2026-12-03T21:46:36Z"
+            },
             "0.1.60": {
                 "name": "quinceproject/theme",
                 "version": "0.1.60",

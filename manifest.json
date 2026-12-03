@@ -2251,10 +2251,10 @@
         },
         "quince_cmp": {
             "repository": "quinceproject/quince_cmp",
-            "version": "0.5.1",
-            "package": "https://github.com/quinceproject/quince_cmp/releases/download/v0.5.1/quince_cmp.zip",
-            "sha256": "36275db7256f7e4570eae9d8e5977913f331ba536195a1ebf8eef4f7237728be",
-            "notes": "https://github.com/quinceproject/quince_cmp/releases/tag/v0.5.1"
+            "version": "0.6.0",
+            "package": "https://github.com/quinceproject/quince_cmp/releases/download/v0.6.0/quince_cmp.zip",
+            "sha256": "f715ce4062473485dd88f5536e071c2ddae848853b0e3157fa33f2e3955184ac",
+            "notes": "https://github.com/quinceproject/quince_cmp/releases/tag/v0.6.0"
         },
         "quince_contacts": {
             "repository": "quinceproject/quince_contacts",
@@ -2321,10 +2321,10 @@
         },
         "quince_notifuse": {
             "repository": "quinceproject/quince_notifuse",
-            "version": "0.1.0",
-            "package": "https://github.com/quinceproject/quince_notifuse/releases/download/v0.1.0/quince_notifuse.zip",
-            "sha256": "acd94a6e797b6554c6c3f2d7c0957215c22915e37159c7efe9258d6a0557ca40",
-            "notes": "https://github.com/quinceproject/quince_notifuse/releases/tag/v0.1.0"
+            "version": "0.2.0",
+            "package": "https://github.com/quinceproject/quince_notifuse/releases/download/v0.2.0/quince_notifuse.zip",
+            "sha256": "8cb8f3538a66ea409a62180d15c1c61ebd26fa673d331328da35c8ab5a8e0fa4",
+            "notes": "https://github.com/quinceproject/quince_notifuse/releases/tag/v0.2.0"
         },
         "quince_offers": {
             "repository": "quinceproject/quince_offers",
@@ -2400,10 +2400,10 @@
     "themes": {
         "quince": {
             "repository": "quinceproject/quince",
-            "version": "0.1.60",
-            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.60/quince.zip",
-            "sha256": "44439977351e44d785132de285fe0528c3268c631b91b61d3f446e28fcbf0c37",
-            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.60"
+            "version": "0.1.61",
+            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.61/quince.zip",
+            "sha256": "20f4fdc909bbc8627026b4d736c64af691b52760fd7620a4294cb4bb5e6c5b2c",
+            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.61"
         }
     }
 }
