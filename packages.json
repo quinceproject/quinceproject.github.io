@@ -2855,6 +2855,26 @@
             }
         },
         "quinceproject/offers": {
+            "0.6.1": {
+                "name": "quinceproject/offers",
+                "version": "0.6.1",
+                "type": "prestashop-module",
+                "license": [
+                    "GPL-2.0"
+                ],
+                "homepage": "https://github.com/quinceproject/quince_offers",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_offers"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_offers/releases/download/v0.6.1/quince_offers.zip"
+                },
+                "time": "2026-12-04T09:30:06Z"
+            },
             "0.6.0": {
                 "name": "quinceproject/offers",
                 "version": "0.6.0",
@@ -3467,9 +3487,9 @@
             }
         },
         "quinceproject/quince": {
-            "2026.12.03": {
+            "2026.12.04": {
                 "name": "quinceproject/quince",
-                "version": "2026.12.03",
+                "version": "2026.12.04",
                 "type": "metapackage",
                 "description": "Quince Engine, the Quince theme and every Quince module",
                 "license": [
@@ -3503,7 +3523,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-03T22:01:45Z"
+                "time": "2026-12-04T09:30:06Z"
             }
         },
         "quinceproject/recaptcha": {
@@ -4132,6 +4152,24 @@
             }
         },
         "quinceproject/theme": {
+            "0.1.62": {
+                "name": "quinceproject/theme",
+                "version": "0.1.62",
+                "type": "prestashop-theme",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince/releases/download/v0.1.62/quince.zip"
+                },
+                "time": "2026-12-04T09:29:42Z"
+            },
             "0.1.61": {
                 "name": "quinceproject/theme",
                 "version": "0.1.61",
