@@ -189,6 +189,16 @@
   .term{margin:28px 0 0;background:#141925;padding:26px 28px;font-family:var(--mono);font-size:14px;line-height:1.8;color:#e1e6ef;overflow-x:auto;white-space:pre}
   .term .pr{color:var(--sky);user-select:none}
 
+  /* API: white band between the installation and the footer, three columns of text */
+  .api{background:var(--white);padding-block:136px}
+  .api-head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+  .api-head > p{margin:0;font-size:19px;color:var(--muted);max-width:32rem}
+  .api-ways{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin:72px 0 56px;padding-top:32px;border-top:1px solid var(--line)}
+  .api-ways small{font-family:var(--mono);font-size:15px;color:var(--amber-text)}
+  .api-ways div:nth-child(2) small{color:var(--lilac-text)}
+  .api-ways div:nth-child(3) small{color:var(--sky-text)}
+  .api-ways p{margin:12px 0 0;font-size:16px;color:#3e4658}
+
   /* Footer with coffee and the large wordmark */
   .foot{background:var(--bg);padding-block:136px 40px;overflow:hidden}
   .coffee{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:end;padding-bottom:96px;border-bottom:1px solid var(--line)}
@@ -200,7 +210,8 @@
   .foot-line a:hover{color:var(--ink)}
 
   @media (max-width:1000px){
-    .duo-head,.grp-top,.install-head,.coffee{grid-template-columns:1fr;gap:24px}
+    .duo-head,.grp-top,.install-head,.coffee,.api-head{grid-template-columns:1fr;gap:24px}
+    .api-ways{grid-template-columns:1fr;gap:28px}
     .mods{grid-template-columns:1fr 1fr}
     .ways{grid-template-columns:1fr}
     .diagram{grid-template-columns:1fr;gap:0;padding:24px}
@@ -216,7 +227,8 @@
     .hero-sub{font-size:19px}
     .facts{grid-template-columns:1fr;gap:16px;margin-top:64px}
     .statement{padding-block:88px}
-    .duo,.groups,.install{padding-block:80px}
+    .duo,.groups,.install,.api{padding-block:80px}
+    .api-ways{margin:48px 0 40px}
     .diagram{margin-top:48px;padding:16px}
     .panel{grid-template-columns:96px 1fr}
     .grp{padding:28px 20px 32px}
@@ -254,6 +266,7 @@
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>
           View on GitHub
         </a>
+        <a class="btn btn-line" href="#api">API</a>
       </div>
 
       <div class="facts">
@@ -451,6 +464,33 @@
           <p class="note">Updating: <code class="c">composer update</code> in the <code class="c">quince/</code> folder downloads new releases and updates the modules in the shop right away. Details in the <a href="https://github.com/quinceproject/setup">setup repository</a>.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="api" id="api">
+    <div class="wrap">
+      <div class="api-head">
+        <div>
+          <p class="label up">API</p>
+          <h2>Connect your own systems</h2>
+        </div>
+        <p>Quince modules work with a CRM, an ERP, a PIM or an automation tool. Everything goes through the PrestaShop 9.2 Admin API with OAuth2, and the shop can also send events out by itself.</p>
+      </div>
+      <div class="api-ways">
+        <div>
+          <small>Read</small>
+          <p>Quotes, enquiries to a specialist, withdrawal statements, consents and merchandise returns, polled with a cursor that never returns the same item twice.</p>
+        </div>
+        <div>
+          <small>Write</small>
+          <p>Catalogue dictionaries, the GPSR register, video links, spare parts and set items on the product, statuses of withdrawals and returns.</p>
+        </div>
+        <div>
+          <small>Get notified</small>
+          <p>New quotes, enquiries, questions and every step of a withdrawal, as signed webhooks, retried when the receiver is down.</p>
+        </div>
+      </div>
+      <a class="btn" href="api/">See the API reference</a>
     </div>
   </section>
   </main>
