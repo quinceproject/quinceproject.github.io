@@ -2329,10 +2329,10 @@
         },
         "quince_insight": {
             "repository": "quinceproject/quince_insight",
-            "version": "0.1.13",
-            "package": "https://github.com/quinceproject/quince_insight/releases/download/v0.1.13/quince_insight.zip",
-            "sha256": "06575b908efe588fece599d0e283569cd128bec826cd77c35840d7d9bfd59eb8",
-            "notes": "https://github.com/quinceproject/quince_insight/releases/tag/v0.1.13"
+            "version": "0.1.14",
+            "package": "https://github.com/quinceproject/quince_insight/releases/download/v0.1.14/quince_insight.zip",
+            "sha256": "5d2d16f753fe372f8615910246e82e624c6bf25eb3026e2fa61d9abe01727c49",
+            "notes": "https://github.com/quinceproject/quince_insight/releases/tag/v0.1.14"
         },
         "quince_linkblocks": {
             "repository": "quinceproject/quince_linkblocks",
