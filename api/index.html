@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API: Quince Project</title>
+<meta name="description" content="The Admin API of Quince Engine and the Quince modules for PrestaShop 9.2: endpoints, scopes, product fields and outgoing events.">
+<link rel="canonical" href="https://quinceproject.github.io/api/">
+<link rel="icon" type="image/png" href="../assets/quince.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quinceproject.github.io/api/">
+<meta property="og:title" content="Quince Project API">
+<meta property="og:description" content="Endpoints, scopes, product fields and outgoing events of the Quince modules.">
+<meta property="og:image" content="https://quinceproject.github.io/assets/quince.png">
+<meta name="twitter:card" content="summary">
+<link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Same fonts, colours and pieces as the home page. Fonts are served from this site. */
+  @font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(../assets/fonts/instrument-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(../assets/fonts/instrument-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-mono-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-mono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/dm-mono-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:'DM Mono';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/dm-mono-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+  :root{
+    --ink:#161b28;--navy:#0b1730;--charcoal:#1f2533;--muted:#5d6576;--line:#dfe3ea;--bg:#f3f5f8;--white:#ffffff;
+    --amber:#ffc56b;--amber-soft:#ffecc9;--amber-text:#df9318;
+    --lilac:#b8aef6;--lilac-soft:#e9e5fd;--lilac-text:#7f73ea;
+    --sky:#8fd3f7;--sky-soft:#dff2fd;--sky-text:#2f9fd8;
+    --font:'Instrument Sans',Arial,sans-serif;--mono:'DM Mono',Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1328px;margin:0 auto;padding-inline:56px}
+  .up{text-transform:uppercase;letter-spacing:.02em}
+  code{font-family:var(--mono);font-size:.86em}
+
+  /* Opening: the same glow as the home page, shorter */
+  .hero{position:relative;overflow:hidden;background:var(--bg)}
+  .hero-wash{position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(60% 70% at 8% 10%,rgba(255,197,107,.55),transparent 70%),
+      radial-gradient(45% 60% at 62% 0%,rgba(184,174,246,.55),transparent 70%),
+      radial-gradient(50% 70% at 100% 20%,rgba(143,211,247,.6),transparent 70%)}
+  .beam{position:absolute;top:-10%;width:150px;height:80%;background:rgba(255,255,255,.35);transform:skewY(-18deg);pointer-events:none}
+  .beam.b1{left:6%}
+  .beam.b2{left:24%;width:90px;background:rgba(255,255,255,.25)}
+  .beam.b3{left:58%;width:120px}
+  .beam.b4{left:78%;width:60px;background:rgba(255,255,255,.3)}
+  .hero > .wrap{position:relative;z-index:1}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:96px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+  .brand img{width:32px;height:32px;border-radius:50%}
+  .bar nav{display:flex;align-items:center;gap:36px;font-size:15px}
+  .bar nav a{text-decoration:none}
+  .bar nav a:hover{color:var(--lilac-text)}
+  .btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 28px;font-weight:500;font-size:16px;text-decoration:none;background:var(--charcoal);color:#fff;transition:background .15s}
+  .btn:hover{background:var(--navy)}
+  .bar nav a.btn:hover{color:#fff}
+  .bar .btn{height:48px;padding:0 22px}
+  .hero h1{margin:0;padding-top:96px;font-size:clamp(48px,7vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:400}
+  .hero-sub{margin:32px 0 0;font-size:22px;line-height:1.45;max-width:40rem}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:96px;padding-block:28px 40px;border-top:1px solid rgba(22,27,40,.15);font-size:15px;color:var(--muted)}
+  .facts b{display:block;color:var(--ink);font-weight:500;font-size:17px}
+
+  .label{font-family:var(--mono);font-size:13px;color:var(--muted);margin:0 0 20px}
+  h2{margin:0;font-size:clamp(36px,4.6vw,64px);line-height:1.04;letter-spacing:-.04em;font-weight:400;text-wrap:balance}
+  .head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+  .head > p{margin:0;font-size:19px;color:var(--muted);max-width:34rem}
+
+  /* Access: three numbered steps on white */
+  .access{background:var(--white);padding-block:136px}
+  .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:72px}
+  .step{background:var(--bg);padding:36px 32px 40px;min-width:0}
+  .step small{font-family:var(--mono);font-size:15px;color:var(--amber-text)}
+  .step:nth-child(2) small{color:var(--lilac-text)}
+  .step:nth-child(3) small{color:var(--sky-text)}
+  .step h3{margin:14px 0 0;font-size:24px;font-weight:400;letter-spacing:-.01em}
+  .step p{margin:12px 0 0;color:#3e4658;font-size:15.5px}
+  .code{margin:20px 0 0;background:var(--charcoal);color:#e1e6ef;padding:18px 20px;font-family:var(--mono);font-size:13px;line-height:1.7;overflow-x:auto;white-space:pre}
+  .code .c{color:#8d96aa}
+
+  /* Endpoints: one row per module, name left, endpoints right */
+  .ends{padding-block:136px}
+  .mod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px;padding:40px 0;border-top:1px solid var(--line);scroll-margin-top:24px}
+  .ends .mods{margin-top:72px;border-bottom:1px solid var(--line)}
+  .mod h3{margin:0;font-size:24px;font-weight:400;letter-spacing:-.01em}
+  .mod h3 a{text-decoration:none}
+  .mod h3 a:hover{color:var(--lilac-text)}
+  .mod > div > p{margin:10px 0 0;font-size:15.5px;color:#3e4658}
+  .scopes{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .scopes span{font-family:var(--mono);font-size:12px;padding:3px 8px;background:var(--lilac-soft);color:#4b40b8}
+  .doc{display:inline-block;margin-top:16px;font-size:15px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor}
+  .doc:hover{color:var(--lilac-text)}
+  .eps{list-style:none;margin:0;padding:0}
+  .eps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .eps li:last-child{border-bottom:0}
+  .eps b{font-family:var(--mono);font-size:12.5px;font-weight:500;padding-top:3px}
+  .m-get{color:var(--sky-text)}
+  .m-post{color:var(--amber-text)}
+  .m-put,.m-patch{color:var(--lilac-text)}
+  .eps code{font-size:14px;word-break:break-all}
+  .eps span{display:block;color:var(--muted);font-size:14px}
+
+  /* Product fields: cards on the grid paper of the home page diagram */
+  .fields{background:var(--white);padding-block:136px}
+  .paper{margin-top:72px;padding:48px;background:var(--bg);
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--white);box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(11,23,48,.35);padding:28px;min-width:0}
+  .card .path{font-family:var(--mono);font-size:13px;color:var(--lilac-text);word-break:break-all}
+  .card h3{margin:12px 0 0;font-size:20px;font-weight:600;letter-spacing:-.01em}
+  .card p{margin:8px 0 0;font-size:15px;color:#3e4658}
+  .card .by{display:block;margin-top:14px;font-size:13px;color:var(--muted)}
+  .card .by a{text-decoration:none;border-bottom:1px solid var(--line)}
+  .paper .code{margin-top:16px}
+
+  /* Events on charcoal, like the installation on the home page */
+  .events{background:var(--charcoal);color:#fff;padding-block:136px}
+  .events .label{color:#9aa3b5}
+  .events .head > p{color:#b6bdcc}
+  .ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:72px}
+  .ev{background:#2a3142;padding:40px;min-width:0}
+  .ev h3{margin:0;font-size:24px;font-weight:400;letter-spacing:-.01em}
+  .ev > p{margin:12px 0 0;color:#b6bdcc;font-size:15.5px}
+  .ev .code{background:#141925}
+  .hdrs{list-style:none;margin:20px 0 0;padding:0}
+  .hdrs li{padding:12px 0;border-top:1px solid #3a4256;color:#b6bdcc;font-size:15px}
+  .hdrs code{color:#e1e6ef}
+  .hdrs li > code:first-child{display:block;color:#fff;font-size:14px;margin-bottom:2px}
+  .types{list-style:none;margin:20px 0 0;padding:0}
+  .types li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:11px 0;border-top:1px solid #3a4256;font-size:15px;color:#b6bdcc}
+  .types code{color:#fff;font-size:14px}
+  .types a{color:#8d96aa;text-decoration:none;font-size:14px}
+  .types a:hover{color:#fff}
+
+  .foot{background:var(--bg);padding-block:96px 40px;overflow:hidden}
+  .word{display:inline-block;padding-right:.04em;margin:0;font-size:clamp(80px,19vw,300px);line-height:.8;letter-spacing:-.06em;font-weight:500;
+    background:linear-gradient(90deg,var(--amber) 0%,var(--lilac) 55%,var(--sky) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .foot-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px;color:var(--muted)}
+  .foot-line a{text-decoration:none}
+  .foot-line a:hover{color:var(--ink)}
+
+  @media (max-width:1000px){
+    .head,.mod{grid-template-columns:1fr;gap:24px}
+    .steps3,.cards,.ev-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:700px){
+    .wrap{padding-inline:16px}
+    .bar{height:72px}
+    .bar nav{gap:16px}
+    .bar nav .hide-s{display:none}
+    .hero h1{padding-top:48px}
+    .hero-sub{font-size:19px}
+    .facts{grid-template-columns:1fr;gap:16px;margin-top:56px}
+    .access,.ends,.fields,.events{padding-block:80px}
+    .steps3,.ends .mods,.ev-grid{margin-top:48px}
+    .paper{margin-top:48px;padding:16px}
+    .step,.ev{padding:24px}
+    .eps li{grid-template-columns:52px minmax(0,1fr);gap:10px}
+    .foot{padding-block:64px 32px}
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-wash" aria-hidden="true"></div>
+    <i class="beam b1" aria-hidden="true"></i><i class="beam b2" aria-hidden="true"></i><i class="beam b3" aria-hidden="true"></i><i class="beam b4" aria-hidden="true"></i>
+    <div class="wrap">
+      <div class="bar">
+        <a class="brand" href="../"><img src="../assets/quince.png" alt="" width="32" height="32">Quince Project</a>
+        <nav>
+          <a class="hide-s" href="#endpoints">Endpoints</a>
+          <a class="hide-s" href="#fields">Product fields</a>
+          <a class="hide-s" href="#events">Events</a>
+          <a class="btn" href="https://github.com/quinceproject">GitHub</a>
+        </nav>
+      </div>
+
+      <h1>API</h1>
+      <p class="hero-sub">Read and write the data of Quince modules from your own systems: a CRM, an ERP, a PIM or an automation tool. Everything goes through the PrestaShop 9.2 Admin API, and the shop can also send events out by itself.</p>
+
+      <div class="facts">
+        <div><b>One API</b>The native PrestaShop Admin API with OAuth2. No separate keys or addresses.</div>
+        <div><b>Two directions</b>Ask the shop when you want, or let it notify you with signed webhooks.</div>
+        <div><b>Per shop</b>Every request names its shop. In a multistore nothing leaks between shops.</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="access" id="access">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <p class="label up">Access</p>
+            <h2>One client, the scopes you need</h2>
+          </div>
+          <p>Quince modules add their own scopes to the PrestaShop Admin API. Give a client only the scopes of the modules it works with, and only the write scopes it really needs.</p>
+        </div>
+
+        <div class="steps3">
+          <div class="step">
+            <small>01</small>
+            <h3>Create a client</h3>
+            <p>In the back office, in the Advanced Parameters menu, or from the console:</p>
+<pre class="code">php bin/console prestashop:api-client \
+  create my-tool --name="My tool" \
+  --scopes=quince_offers_read</pre>
+          </div>
+          <div class="step">
+            <small>02</small>
+            <h3>Get a token</h3>
+            <p>OAuth2 with <code>client_credentials</code>. The token lives briefly: ask for a new one when it expires.</p>
+<pre class="code">POST /admin-api/access_token
+
+grant_type=client_credentials
+&amp;client_id=my-tool
+&amp;client_secret=…
+&amp;scope=quince_offers_read</pre>
+          </div>
+          <div class="step">
+            <small>03</small>
+            <h3>Name the shop</h3>
+            <p>Add <code>shopId</code> to every request as a query parameter, also when writing. Without it a list is empty and a single item is <code>404</code>.</p>
+<pre class="code">GET /admin-api/quince-offers/offers
+    ?shopId=1&amp;sinceId=0
+Authorization: Bearer …</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ends" id="endpoints">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <p class="label up">Endpoints</p>
+            <h2>What each module exposes</h2>
+          </div>
+          <p>Paths are relative to <code>/admin-api</code>. Each module has a full description in its repository: the fields, the cursor for polling, the errors and what it does not do.</p>
+        </div>
+
+        <div class="mods">
+
+          <div class="mod" id="quince_offers">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_offers">Quince Offers</a></h3>
+              <p>The PDF quotes the shop issued: buyer, items with prices frozen on the day of issue, the shop's expert and the file.</p>
+              <div class="scopes"><span>quince_offers_read</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_offers/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-offers/offers</code><span>quotes after a given one, cursor <code>sinceId</code></span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-offers/offers/{id}</code><span>one quote</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-offers/offers/{id}/pdf</code><span>the PDF file, binary</span></div></li>
+            </ul>
+          </div>
+
+          <div class="mod" id="quince_contacts">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_contacts">Quince Contacts</a></h3>
+              <p>The log of enquiries customers sent to a specialist. The phone of a shop contact comes on the native <code>/contacts</code>.</p>
+              <div class="scopes"><span>quince_contacts_read</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_contacts/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-contacts/messages</code><span>enquiries after a given one, cursor <code>sinceId</code></span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-contacts/messages/{id}</code><span>one enquiry</span></div></li>
+            </ul>
+          </div>
+
+          <div class="mod" id="quince_withdrawal">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_withdrawal">Quince Withdrawal</a></h3>
+              <p>Withdrawal statements from start to finish: read them, record one sent outside the shop, move it through its statuses and report the refund.</p>
+              <div class="scopes"><span>quince_withdrawal_read</span><span>quince_withdrawal_write</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_withdrawal/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-withdrawal/statements</code><span>statements changed since a moment, cursor <code>updatedSince</code></span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-withdrawal/statements/{id}</code><span>one statement</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-withdrawal/statements</code><span>record a statement sent by e-mail, post or another way</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-withdrawal/statements/{id}/confirm</code><span>confirm; creates the native merchandise return for goods</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-withdrawal/statements/{id}/accept</code><span>accept the return</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-withdrawal/statements/{id}/reject</code><span>reject with a reason</span></div></li>
+              <li><b class="m-patch">PATCH</b><div><code>/quince-withdrawal/statements/{id}/settlement</code><span>report when and how the money went back</span></div></li>
+            </ul>
+          </div>
+
+          <div class="mod" id="quince_cmp">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_cmp">Quince CMP</a></h3>
+              <p>The consent register: the state of a person's consents, the event log, the consent types and the versions of their texts.</p>
+              <div class="scopes"><span>quince_cmp_consent_read</span><span>quince_cmp_consent_write</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_cmp/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-cmp/consents/{email}</code><span>the consent state of one person</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-cmp/consent-events</code><span>the event log, with filters</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-cmp/consent-events/{id}</code><span>one event</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-cmp/consent-events</code><span>add a consent given or withdrawn elsewhere</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-cmp/consent-types</code><span>the consent types of the shop</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-cmp/consent-types/{code}</code><span>one consent type</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-cmp/consent-versions</code><span>the version history of a consent text</span></div></li>
+            </ul>
+          </div>
+
+          <div class="mod" id="quince_gpsr">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_gpsr">Quince GPSR</a></h3>
+              <p>The register of manufacturers and responsible persons. Their assignment to products and the safety text go through the native <code>/products</code>.</p>
+              <div class="scopes"><span>quince_gpsr_register_read</span><span>quince_gpsr_register_write</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_gpsr/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-gpsr/organizations</code><span>the companies in the register</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-gpsr/organizations/{code}</code><span>one company</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-gpsr/organizations</code><span>write one company</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-gpsr/organizations/batch</code><span>write many at once</span></div></li>
+            </ul>
+          </div>
+
+          <div class="mod" id="quince_dictionaries">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_dictionaries">Quince Dictionaries</a></h3>
+              <p>Catalogue dictionaries sent to the shop by an outside system: the definition, the entries and their links to products.</p>
+              <div class="scopes"><span>quince_dictionaries_read</span><span>quince_dictionaries_write</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_dictionaries/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-dictionaries/dictionaries/{key}</code><span>the state of a dictionary</span></div></li>
+              <li><b class="m-put">PUT</b><div><code>/quince-dictionaries/dictionaries/{key}</code><span>the definition</span></div></li>
+              <li><b class="m-post">POST</b><div><code>/quince-dictionaries/dictionaries/{key}/entries/batch</code><span>the entries</span></div></li>
+              <li><b class="m-put">PUT</b><div><code>/quince-dictionaries/dictionaries/{key}/links/batch</code><span>links of several products</span></div></li>
+              <li><b class="m-put">PUT</b><div><code>/quince-dictionaries/dictionaries/{key}/products/{sku}/links</code><span>links of one product</span></div></li>
+            </ul>
+          </div>
+
+          <div class="mod" id="quince_api">
+            <div>
+              <h3><a href="https://github.com/quinceproject/quince_api">Quince API</a></h3>
+              <p>Data the native Admin API does not expose. Today: merchandise returns with their lines, and changing their state.</p>
+              <div class="scopes"><span>quince_api_order_returns_read</span><span>quince_api_order_returns_write</span></div>
+              <a class="doc" href="https://github.com/quinceproject/quince_api/blob/main/API.md">API.md</a>
+            </div>
+            <ul class="eps">
+              <li><b class="m-get">GET</b><div><code>/quince-api/info</code><span>the module version and its resources</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-api/order-return-states</code><span>the return states of the shop</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-api/order-returns</code><span>merchandise returns</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-api/order-returns/{id}</code><span>one return with its lines</span></div></li>
+              <li><b class="m-patch">PATCH</b><div><code>/quince-api/order-returns/{id}</code><span>change its state</span></div></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="fields" id="fields">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <p class="label up">Product fields</p>
+            <h2>Fields on the native product</h2>
+          </div>
+          <p>Some modules add fields to the product itself through the PrestaShop 9.2 extra properties. They have no endpoint of their own: read and write them on <code>/products/{productId}</code> under <code>extraProperties</code>, with the native <code>product_read</code> and <code>product_write</code> scopes.</p>
+        </div>
+
+        <div class="paper">
+          <div class="cards">
+            <div class="card">
+              <span class="path">quince_engine.quince_videos</span>
+              <h3>Video links</h3>
+              <p>YouTube or Vimeo addresses separated by commas, per language. The theme shows them in the product gallery next to the photos.</p>
+              <span class="by">Quince Engine · <a href="https://github.com/quinceproject/quince_engine/blob/main/API.md">API.md</a></span>
+            </div>
+            <div class="card">
+              <span class="path">quince_crossselling.spare_parts</span>
+              <h3>Spare parts</h3>
+              <p>Product references separated by commas, per shop. The product page shows the parts, and each part shows what it fits.</p>
+              <span class="by">Quince Cross-selling · <a href="https://github.com/quinceproject/quince_crossselling/blob/main/API.md">API.md</a></span>
+            </div>
+            <div class="card">
+              <span class="path">quince_crossselling.set_items</span>
+              <h3>Set items</h3>
+              <p>Product references of the items in a set, per shop. The set stays an ordinary product with its own stock and price.</p>
+              <span class="by">Quince Cross-selling · <a href="https://github.com/quinceproject/quince_crossselling/blob/main/API.md">API.md</a></span>
+            </div>
+            <div class="card">
+              <span class="path">quince_gpsr.manufacturer · responsible</span>
+              <h3>Manufacturer and responsible person</h3>
+              <p>Codes of companies from the GPSR register, on the product. The same fields exist on the brand.</p>
+              <span class="by">Quince GPSR · <a href="https://github.com/quinceproject/quince_gpsr/blob/main/API.md">API.md</a></span>
+            </div>
+            <div class="card">
+              <span class="path">quince_gpsr.safety</span>
+              <h3>Safety information</h3>
+              <p>Warnings and safety instructions, per language, shown on the product page.</p>
+              <span class="by">Quince GPSR · <a href="https://github.com/quinceproject/quince_gpsr/blob/main/API.md">API.md</a></span>
+            </div>
+            <div class="card">
+              <span class="path">quince_contacts.phone</span>
+              <h3>Contact phone</h3>
+              <p>Not on the product, on the native shop contact: <code>/contacts/{id}</code> with the <code>contact_read</code> scope.</p>
+              <span class="by">Quince Contacts · <a href="https://github.com/quinceproject/quince_contacts/blob/main/API.md">API.md</a></span>
+            </div>
+          </div>
+<pre class="code">PATCH /admin-api/products/21?shopId=1
+Content-Type: application/merge-patch+json
+
+{ "extraProperties": {
+    "quince_engine":       { "quince_videos": { "en-US": "https://youtu.be/…" } },
+    "quince_crossselling": { "spare_parts": "ABC-100,ABC-101" }
+} }</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="events" id="events">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <p class="label up">Events</p>
+            <h2>Let the shop tell you</h2>
+          </div>
+          <p>With Quince Events installed, the modules send what happens in the shop to an address you set: a signed <code>POST</code> per event. An event is stored before it is sent, so a receiver that is down does not lose it; it is retried with growing pauses.</p>
+        </div>
+
+        <div class="ev-grid">
+          <div class="ev">
+            <h3>What arrives</h3>
+<pre class="code">{
+  "id": "5f0c1e…",
+  "type": "quote.created",
+  "occurred_at": "2026-12-04T10:42:11+00:00",
+  "source": "quince_offers",
+  "shop": { "id": 1, "name": "…", "url": "https://…/",
+            "language": "en" },
+  "context": { … },
+  "data": { … }
+}</pre>
+            <ul class="hdrs">
+              <li><code>X-Quince-Signature</code><code>sha256=</code> HMAC SHA-256 of <code>timestamp + "." + raw body</code> with the shared secret</li>
+              <li><code>X-Quince-Timestamp</code>the time of this attempt; reject one more than 300 seconds off your clock</li>
+              <li><code>X-Quince-Event-Id</code>the same on every retry, for deduplication</li>
+            </ul>
+            <p>Any <code>2xx</code> answer within 2 seconds counts as delivered. <a href="https://github.com/quinceproject/quince_events">Quince Events README</a></p>
+          </div>
+          <div class="ev">
+            <h3>Event types</h3>
+            <ul class="types">
+              <li><code>quote.created</code><a href="https://github.com/quinceproject/quince_offers/blob/main/API.md">Quince Offers</a></li>
+              <li><code>contact.enquiry</code><a href="https://github.com/quinceproject/quince_contacts/blob/main/API.md">Quince Contacts</a></li>
+              <li><code>qa.question</code><a href="https://github.com/quinceproject/quince_qa">Quince Q&amp;A</a></li>
+              <li><code>withdrawal.submitted</code><a href="https://github.com/quinceproject/quince_withdrawal/blob/main/API.md">Quince Withdrawal</a></li>
+              <li><code>withdrawal.acknowledged</code><a href="https://github.com/quinceproject/quince_withdrawal/blob/main/API.md">Quince Withdrawal</a></li>
+              <li><code>withdrawal.accepted</code><a href="https://github.com/quinceproject/quince_withdrawal/blob/main/API.md">Quince Withdrawal</a></li>
+              <li><code>withdrawal.rejected</code><a href="https://github.com/quinceproject/quince_withdrawal/blob/main/API.md">Quince Withdrawal</a></li>
+              <li><code>withdrawal.settled</code><a href="https://github.com/quinceproject/quince_withdrawal/blob/main/API.md">Quince Withdrawal</a></li>
+              <li><code>quince.test</code><a href="https://github.com/quinceproject/quince_events">Quince Events</a></li>
+            </ul>
+            <p>Quince CMP sends consent changes through its own channel, described in its <a href="https://github.com/quinceproject/quince_cmp/blob/main/API.md">API.md</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p class="word" aria-hidden="true">Quince</p>
+      <div class="foot-line">
+        <span>© 2026 Marcin Gajewski · OSL-3.0</span>
+        <a href="https://github.com/quinceproject">github.com/quinceproject</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
