@@ -367,6 +367,24 @@
             }
         },
         "quinceproject/cmp": {
+            "0.6.2": {
+                "name": "quinceproject/cmp",
+                "version": "0.6.2",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_cmp",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_cmp"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_cmp/releases/download/v0.6.2/quince_cmp.zip"
+                },
+                "time": "2026-12-06T11:55:44Z"
+            },
             "0.6.1": {
                 "name": "quinceproject/cmp",
                 "version": "0.6.1",
@@ -1239,6 +1257,24 @@
             }
         },
         "quinceproject/engine": {
+            "0.10.33": {
+                "name": "quinceproject/engine",
+                "version": "0.10.33",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_engine",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_engine"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.33/quince_engine.zip"
+                },
+                "time": "2026-12-06T11:55:45Z"
+            },
             "0.10.32": {
                 "name": "quinceproject/engine",
                 "version": "0.10.32",
@@ -3653,7 +3689,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-06T11:45:21Z"
+                "time": "2026-12-06T11:55:45Z"
             }
         },
         "quinceproject/recaptcha": {
