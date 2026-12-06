@@ -2280,10 +2280,10 @@
         },
         "quince_contacts": {
             "repository": "quinceproject/quince_contacts",
-            "version": "0.8.0",
-            "package": "https://github.com/quinceproject/quince_contacts/releases/download/v0.8.0/quince_contacts.zip",
-            "sha256": "96149835ad26830f9a949992a94712031dff8bc45e5f9a21a01b489296ce9edb",
-            "notes": "https://github.com/quinceproject/quince_contacts/releases/tag/v0.8.0"
+            "version": "0.8.1",
+            "package": "https://github.com/quinceproject/quince_contacts/releases/download/v0.8.1/quince_contacts.zip",
+            "sha256": "c9cd50ff953cc75f84258b7565eb4bc40c895bd93e083e0520896aea95c711be",
+            "notes": "https://github.com/quinceproject/quince_contacts/releases/tag/v0.8.1"
         },
         "quince_crossselling": {
             "repository": "quinceproject/quince_crossselling",
@@ -2350,10 +2350,10 @@
         },
         "quince_offers": {
             "repository": "quinceproject/quince_offers",
-            "version": "0.7.0",
-            "package": "https://github.com/quinceproject/quince_offers/releases/download/v0.7.0/quince_offers.zip",
-            "sha256": "a926209fecfb9271a7a05c979a0e6cd108d128e1d443e3321e626c918d5773ed",
-            "notes": "https://github.com/quinceproject/quince_offers/releases/tag/v0.7.0"
+            "version": "0.7.1",
+            "package": "https://github.com/quinceproject/quince_offers/releases/download/v0.7.1/quince_offers.zip",
+            "sha256": "5689f37b1917cc40d10ff778a310674195243e1f35b2823d3f2369f5ff0753cc",
+            "notes": "https://github.com/quinceproject/quince_offers/releases/tag/v0.7.1"
         },
         "quince_omnibus": {
             "repository": "quinceproject/quince_omnibus",
