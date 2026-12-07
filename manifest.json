@@ -2291,10 +2291,10 @@
         },
         "quince_contacts": {
             "repository": "quinceproject/quince_contacts",
-            "version": "0.8.1",
-            "package": "https://github.com/quinceproject/quince_contacts/releases/download/v0.8.1/quince_contacts.zip",
-            "sha256": "c9cd50ff953cc75f84258b7565eb4bc40c895bd93e083e0520896aea95c711be",
-            "notes": "https://github.com/quinceproject/quince_contacts/releases/tag/v0.8.1"
+            "version": "0.9.0",
+            "package": "https://github.com/quinceproject/quince_contacts/releases/download/v0.9.0/quince_contacts.zip",
+            "sha256": "1d7a3684e1469d8bf0986f4d904aa61dde8b3d0eebae1aaa129899bb67c639ef",
+            "notes": "https://github.com/quinceproject/quince_contacts/releases/tag/v0.9.0"
         },
         "quince_crossselling": {
             "repository": "quinceproject/quince_crossselling",

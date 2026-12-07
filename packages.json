@@ -729,6 +729,24 @@
             }
         },
         "quinceproject/contacts": {
+            "0.9.0": {
+                "name": "quinceproject/contacts",
+                "version": "0.9.0",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_contacts",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_contacts"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_contacts/releases/download/v0.9.0/quince_contacts.zip"
+                },
+                "time": "2026-12-07T11:19:47Z"
+            },
             "0.8.1": {
                 "name": "quinceproject/contacts",
                 "version": "0.8.1",
@@ -3743,7 +3761,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-07T11:17:07Z"
+                "time": "2026-12-07T11:19:47Z"
             }
         },
         "quinceproject/recaptcha": {
