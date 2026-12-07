@@ -2298,10 +2298,10 @@
         },
         "quince_crossselling": {
             "repository": "quinceproject/quince_crossselling",
-            "version": "0.3.2",
-            "package": "https://github.com/quinceproject/quince_crossselling/releases/download/v0.3.2/quince_crossselling.zip",
-            "sha256": "bffd1e0f049b8d60b03da00dd758c21510a0c295d785f26640ba32e4e14983fb",
-            "notes": "https://github.com/quinceproject/quince_crossselling/releases/tag/v0.3.2"
+            "version": "0.3.3",
+            "package": "https://github.com/quinceproject/quince_crossselling/releases/download/v0.3.3/quince_crossselling.zip",
+            "sha256": "c603f08fc37f8312269a332da349e8bf022377242794616de555194806ea05b9",
+            "notes": "https://github.com/quinceproject/quince_crossselling/releases/tag/v0.3.3"
         },
         "quince_dictionaries": {
             "repository": "quinceproject/quince_dictionaries",
@@ -2433,10 +2433,10 @@
     "themes": {
         "quince": {
             "repository": "quinceproject/quince",
-            "version": "0.1.69",
-            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.69/quince.zip",
-            "sha256": "bda9f71dcdcdfa363c4344610d41212d3546d9a82de7908db862f2434ca22cd3",
-            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.69"
+            "version": "0.1.70",
+            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.70/quince.zip",
+            "sha256": "7c3a7a6f3344d3a020a81c1006ae410a8b18704f10e15ea4a568167f1a7a1ba2",
+            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.70"
         }
     }
 }
