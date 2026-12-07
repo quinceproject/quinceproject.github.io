@@ -1,6 +1,6 @@
 {
     "robots": {
-        "updated": "2026-12-04",
+        "updated": "2026-12-07",
         "source": "https://github.com/ai-robots-txt/ai.robots.txt",
         "bots": {
             "addsearchbot": {
@@ -882,6 +882,17 @@
                 "verify_host": "",
                 "respects": "yes",
                 "default_policy": "block"
+            },
+            "freeserpaibot": {
+                "token": "FreeSerpAIBot",
+                "label": "FreeSerpAIBot",
+                "vendor": "",
+                "category": "other",
+                "description": "Crawler for free web search & SERP API built for AI agents.",
+                "docs_url": "",
+                "verify_host": "",
+                "respects": "unclear",
+                "default_policy": "allow"
             },
             "friendlycrawler": {
                 "token": "FriendlyCrawler",
@@ -2301,10 +2312,10 @@
         },
         "quince_engine": {
             "repository": "quinceproject/quince_engine",
-            "version": "0.10.33",
-            "package": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.33/quince_engine.zip",
-            "sha256": "b96deb606650c10a8c2082f0d2b66fec2ec1eced4b7dc2172c575b696ad067ee",
-            "notes": "https://github.com/quinceproject/quince_engine/releases/tag/v0.10.33"
+            "version": "0.10.34",
+            "package": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.34/quince_engine.zip",
+            "sha256": "f718ebe09524bb68298a1273587d44ec35f2da8b26c30cdce628998e7efa28f8",
+            "notes": "https://github.com/quinceproject/quince_engine/releases/tag/v0.10.34"
         },
         "quince_events": {
             "repository": "quinceproject/quince_events",
@@ -2422,10 +2433,10 @@
     "themes": {
         "quince": {
             "repository": "quinceproject/quince",
-            "version": "0.1.67",
-            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.67/quince.zip",
-            "sha256": "bb0219f4ed5b1f8a83254d49d30214dae1c57e486ec8b64246384fe844aac38e",
-            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.67"
+            "version": "0.1.68",
+            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.68/quince.zip",
+            "sha256": "9d72b75f0a01f9a284af4b697b64b674618d292d1a60b8ee91a9140d34510da2",
+            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.68"
         }
     }
 }
