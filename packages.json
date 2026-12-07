@@ -1019,6 +1019,24 @@
             }
         },
         "quinceproject/crossselling": {
+            "0.3.4": {
+                "name": "quinceproject/crossselling",
+                "version": "0.3.4",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_crossselling",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_crossselling"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_crossselling/releases/download/v0.3.4/quince_crossselling.zip"
+                },
+                "time": "2026-12-07T11:17:07Z"
+            },
             "0.3.3": {
                 "name": "quinceproject/crossselling",
                 "version": "0.3.3",
@@ -3725,7 +3743,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-07T10:50:25Z"
+                "time": "2026-12-07T11:17:07Z"
             }
         },
         "quinceproject/recaptcha": {
@@ -4354,6 +4372,24 @@
             }
         },
         "quinceproject/theme": {
+            "0.1.71": {
+                "name": "quinceproject/theme",
+                "version": "0.1.71",
+                "type": "prestashop-theme",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince/releases/download/v0.1.71/quince.zip"
+                },
+                "time": "2026-12-07T11:17:06Z"
+            },
             "0.1.70": {
                 "name": "quinceproject/theme",
                 "version": "0.1.70",
