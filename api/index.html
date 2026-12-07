@@ -251,7 +251,7 @@ Authorization: Bearer …</pre>
           <div class="mod" id="quince_offers">
             <div>
               <h3><a href="https://github.com/quinceproject/quince_offers">Quince Offers</a></h3>
-              <p>The PDF quotes the shop issued: buyer, items with prices frozen on the day of issue, the shop's expert and the file.</p>
+              <p>The PDF quotes the shop issued: buyer, items with prices frozen on the day of issue, the shop's expert and the file. Each quote carries the customer's language and lead data for a CRM reporting to GA4.</p>
               <div class="scopes"><span>quince_offers_read</span></div>
               <a class="doc" href="https://github.com/quinceproject/quince_offers/blob/main/API.md">API.md</a>
             </div>
@@ -265,13 +265,15 @@ Authorization: Bearer …</pre>
           <div class="mod" id="quince_contacts">
             <div>
               <h3><a href="https://github.com/quinceproject/quince_contacts">Quince Contacts</a></h3>
-              <p>The log of enquiries customers sent to a specialist. The phone of a shop contact comes on the native <code>/contacts</code>.</p>
+              <p>The log of enquiries customers sent to a specialist, with the language of the page and lead data for a CRM reporting to GA4, and the same lead data for messages from the native contact form. The phone of a shop contact comes on the native <code>/contacts</code>.</p>
               <div class="scopes"><span>quince_contacts_read</span></div>
               <a class="doc" href="https://github.com/quinceproject/quince_contacts/blob/main/API.md">API.md</a>
             </div>
             <ul class="eps">
               <li><b class="m-get">GET</b><div><code>/quince-contacts/messages</code><span>enquiries after a given one, cursor <code>sinceId</code></span></div></li>
               <li><b class="m-get">GET</b><div><code>/quince-contacts/messages/{id}</code><span>one enquiry</span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-contacts/threads</code><span>lead data of contact form messages after a given one, cursor <code>sinceId</code></span></div></li>
+              <li><b class="m-get">GET</b><div><code>/quince-contacts/threads/{id}</code><span>lead data of one contact form message</span></div></li>
             </ul>
           </div>
 
