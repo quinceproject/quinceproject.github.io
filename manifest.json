@@ -2261,6 +2261,13 @@
         }
     },
     "modules": {
+        "quince_aifeed": {
+            "repository": "quinceproject/quince_aifeed",
+            "version": "0.1.0",
+            "package": "https://github.com/quinceproject/quince_aifeed/releases/download/v0.1.0/quince_aifeed.zip",
+            "sha256": "a2c25229e9f2c3d9f244d9cfc82d56cfdf0e35cc2c1c44b572ed2ebef68aa200",
+            "notes": "https://github.com/quinceproject/quince_aifeed/releases/tag/v0.1.0"
+        },
         "quince_api": {
             "repository": "quinceproject/quince_api",
             "version": "0.1.4",

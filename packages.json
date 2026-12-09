@@ -1,5 +1,25 @@
 {
     "packages": {
+        "quinceproject/aifeed": {
+            "0.1.0": {
+                "name": "quinceproject/aifeed",
+                "version": "0.1.0",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_aifeed",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_aifeed"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_aifeed/releases/download/v0.1.0/quince_aifeed.zip"
+                },
+                "time": "2026-12-09T14:05:20Z"
+            }
+        },
         "quinceproject/api": {
             "0.1.4": {
                 "name": "quinceproject/api",
@@ -3825,6 +3845,7 @@
                 ],
                 "homepage": "https://quinceproject.github.io",
                 "require": {
+                    "quinceproject/aifeed": "*",
                     "quinceproject/api": "*",
                     "quinceproject/block": "*",
                     "quinceproject/blog": "*",
@@ -3851,7 +3872,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-09T12:32:27Z"
+                "time": "2026-12-09T14:05:20Z"
             }
         },
         "quinceproject/recaptcha": {
