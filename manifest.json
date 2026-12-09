@@ -2263,10 +2263,10 @@
     "modules": {
         "quince_aifeed": {
             "repository": "quinceproject/quince_aifeed",
-            "version": "0.1.0",
-            "package": "https://github.com/quinceproject/quince_aifeed/releases/download/v0.1.0/quince_aifeed.zip",
-            "sha256": "a2c25229e9f2c3d9f244d9cfc82d56cfdf0e35cc2c1c44b572ed2ebef68aa200",
-            "notes": "https://github.com/quinceproject/quince_aifeed/releases/tag/v0.1.0"
+            "version": "0.1.1",
+            "package": "https://github.com/quinceproject/quince_aifeed/releases/download/v0.1.1/quince_aifeed.zip",
+            "sha256": "b6710d8b7f27bd84530abea7a607e0cdac5c00bfb646b9cbb7e6ba9b89cc16db",
+            "notes": "https://github.com/quinceproject/quince_aifeed/releases/tag/v0.1.1"
         },
         "quince_api": {
             "repository": "quinceproject/quince_api",
