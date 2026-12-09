@@ -2277,10 +2277,10 @@
         },
         "quince_blog": {
             "repository": "quinceproject/quince_blog",
-            "version": "0.4.9",
-            "package": "https://github.com/quinceproject/quince_blog/releases/download/v0.4.9/quince_blog.zip",
-            "sha256": "eb2587cf222852314c6c6b9a43348579d611d69f66d810e2aaa871adaf1c4312",
-            "notes": "https://github.com/quinceproject/quince_blog/releases/tag/v0.4.9"
+            "version": "0.4.10",
+            "package": "https://github.com/quinceproject/quince_blog/releases/download/v0.4.10/quince_blog.zip",
+            "sha256": "cd38bfaaf0404f4ce46136aac9b9ae1f8d0739bdedb9c45930d10a52f87b1b70",
+            "notes": "https://github.com/quinceproject/quince_blog/releases/tag/v0.4.10"
         },
         "quince_cmp": {
             "repository": "quinceproject/quince_cmp",

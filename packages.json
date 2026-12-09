@@ -221,6 +221,24 @@
             }
         },
         "quinceproject/blog": {
+            "0.4.10": {
+                "name": "quinceproject/blog",
+                "version": "0.4.10",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_blog",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_blog"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_blog/releases/download/v0.4.10/quince_blog.zip"
+                },
+                "time": "2026-12-09T12:32:27Z"
+            },
             "0.4.9": {
                 "name": "quinceproject/blog",
                 "version": "0.4.9",
@@ -3833,7 +3851,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-09T11:53:35Z"
+                "time": "2026-12-09T12:32:27Z"
             }
         },
         "quinceproject/recaptcha": {
