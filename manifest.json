@@ -2274,187 +2274,187 @@
     "modules": {
         "quince_aifeed": {
             "repository": "quinceproject/quince_aifeed",
-            "version": "0.1.1",
-            "package": "https://github.com/quinceproject/quince_aifeed/releases/download/v0.1.1/quince_aifeed.zip",
-            "sha256": "b6710d8b7f27bd84530abea7a607e0cdac5c00bfb646b9cbb7e6ba9b89cc16db",
-            "notes": "https://github.com/quinceproject/quince_aifeed/releases/tag/v0.1.1"
+            "version": "0.1.2",
+            "package": "https://github.com/quinceproject/quince_aifeed/releases/download/v0.1.2/quince_aifeed.zip",
+            "sha256": "f027c39d31070981a6ca101772de9327f845b1e4efeeed0d844f956ce073da53",
+            "notes": "https://github.com/quinceproject/quince_aifeed/releases/tag/v0.1.2"
         },
         "quince_api": {
             "repository": "quinceproject/quince_api",
-            "version": "0.1.4",
-            "package": "https://github.com/quinceproject/quince_api/releases/download/v0.1.4/quince_api.zip",
-            "sha256": "716465f0b51f7a1ec864f29c1e9eb079123852f6404b5427bc4cc7d9e01296ba",
-            "notes": "https://github.com/quinceproject/quince_api/releases/tag/v0.1.4"
+            "version": "0.1.5",
+            "package": "https://github.com/quinceproject/quince_api/releases/download/v0.1.5/quince_api.zip",
+            "sha256": "a1dfcbcdce49b4fd9f4189884851856a4e421e85bb41d9b6c40b64934c933657",
+            "notes": "https://github.com/quinceproject/quince_api/releases/tag/v0.1.5"
         },
         "quince_block": {
             "repository": "quinceproject/quince_block",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_block/releases/download/v0.1.6/quince_block.zip",
-            "sha256": "8e68103887e8f5e4424d39afdcb3ad0e89c0bc821c39d05e288b1d36c771b09f",
-            "notes": "https://github.com/quinceproject/quince_block/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_block/releases/download/v0.1.7/quince_block.zip",
+            "sha256": "32b6223a7ff3d945ffc46553165a2b43fe7c0d5210732dca3056082b3c0cf90f",
+            "notes": "https://github.com/quinceproject/quince_block/releases/tag/v0.1.7"
         },
         "quince_blog": {
             "repository": "quinceproject/quince_blog",
-            "version": "0.4.10",
-            "package": "https://github.com/quinceproject/quince_blog/releases/download/v0.4.10/quince_blog.zip",
-            "sha256": "cd38bfaaf0404f4ce46136aac9b9ae1f8d0739bdedb9c45930d10a52f87b1b70",
-            "notes": "https://github.com/quinceproject/quince_blog/releases/tag/v0.4.10"
+            "version": "0.4.11",
+            "package": "https://github.com/quinceproject/quince_blog/releases/download/v0.4.11/quince_blog.zip",
+            "sha256": "290a839140447b9d401c9c28111c11f43e2d0f3adbd50af5c2546808e0585a93",
+            "notes": "https://github.com/quinceproject/quince_blog/releases/tag/v0.4.11"
         },
         "quince_cmp": {
             "repository": "quinceproject/quince_cmp",
-            "version": "0.6.2",
-            "package": "https://github.com/quinceproject/quince_cmp/releases/download/v0.6.2/quince_cmp.zip",
-            "sha256": "92ac59b5f458131d648dcb5d6446422fea5bc3b2b87c012e264f6b222d7fe9dc",
-            "notes": "https://github.com/quinceproject/quince_cmp/releases/tag/v0.6.2"
+            "version": "0.6.3",
+            "package": "https://github.com/quinceproject/quince_cmp/releases/download/v0.6.3/quince_cmp.zip",
+            "sha256": "303157080ae1639931542ba413bb48164e9d2dbc7b6d8b5abdcfb8d024cf8d31",
+            "notes": "https://github.com/quinceproject/quince_cmp/releases/tag/v0.6.3"
         },
         "quince_contacts": {
             "repository": "quinceproject/quince_contacts",
-            "version": "0.9.1",
-            "package": "https://github.com/quinceproject/quince_contacts/releases/download/v0.9.1/quince_contacts.zip",
-            "sha256": "3b83b013ac1d67da38d877a1b1f7b8f0547b9121bc6a9cd84000be5393a5bc66",
-            "notes": "https://github.com/quinceproject/quince_contacts/releases/tag/v0.9.1"
+            "version": "0.9.2",
+            "package": "https://github.com/quinceproject/quince_contacts/releases/download/v0.9.2/quince_contacts.zip",
+            "sha256": "09887b0ca7cc9570f1d39538eb37374a519b4653782bd00b003c60fe02797bb7",
+            "notes": "https://github.com/quinceproject/quince_contacts/releases/tag/v0.9.2"
         },
         "quince_crossselling": {
             "repository": "quinceproject/quince_crossselling",
-            "version": "0.3.4",
-            "package": "https://github.com/quinceproject/quince_crossselling/releases/download/v0.3.4/quince_crossselling.zip",
-            "sha256": "ff2fa293567f0afd49fbb76b4c87ca7a522f7a95518328df3aaae4bf0e50f68b",
-            "notes": "https://github.com/quinceproject/quince_crossselling/releases/tag/v0.3.4"
+            "version": "0.3.5",
+            "package": "https://github.com/quinceproject/quince_crossselling/releases/download/v0.3.5/quince_crossselling.zip",
+            "sha256": "64be5197039b8d8a1b1d062d50c288a1296d1f7f0c2ab79bade1de7e1e9b05e1",
+            "notes": "https://github.com/quinceproject/quince_crossselling/releases/tag/v0.3.5"
         },
         "quince_dictionaries": {
             "repository": "quinceproject/quince_dictionaries",
-            "version": "0.3.2",
-            "package": "https://github.com/quinceproject/quince_dictionaries/releases/download/v0.3.2/quince_dictionaries.zip",
-            "sha256": "c090f8ebd69f158c1109cbb4f41f893572b092aadef418cf1ddd81af749fe17d",
-            "notes": "https://github.com/quinceproject/quince_dictionaries/releases/tag/v0.3.2"
+            "version": "0.3.3",
+            "package": "https://github.com/quinceproject/quince_dictionaries/releases/download/v0.3.3/quince_dictionaries.zip",
+            "sha256": "c0e9eb05489c1e9beb4f92b4370776403b9ea04fce6ef4448bea8ca329c7dece",
+            "notes": "https://github.com/quinceproject/quince_dictionaries/releases/tag/v0.3.3"
         },
         "quince_engine": {
             "repository": "quinceproject/quince_engine",
-            "version": "0.10.36",
-            "package": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.36/quince_engine.zip",
-            "sha256": "db7b5a705599b6b67437afb82fcb9bdea51d4be7d381ecacbad2895f71c4310e",
-            "notes": "https://github.com/quinceproject/quince_engine/releases/tag/v0.10.36"
+            "version": "0.10.37",
+            "package": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.37/quince_engine.zip",
+            "sha256": "0a699ec177e4a21186e3f42862495d7b2df4e6c5e11985e720a8d758cddfb67a",
+            "notes": "https://github.com/quinceproject/quince_engine/releases/tag/v0.10.37"
         },
         "quince_events": {
             "repository": "quinceproject/quince_events",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_events/releases/download/v0.1.6/quince_events.zip",
-            "sha256": "0c1952b06588feb08a86147f064b71e814620b1fb5cc0e4a12dc665f85a80548",
-            "notes": "https://github.com/quinceproject/quince_events/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_events/releases/download/v0.1.7/quince_events.zip",
+            "sha256": "8f4ed78082f4940f9f6c8f6f0820b84f23a634fb1f877e1cb319e4ea988b7f6f",
+            "notes": "https://github.com/quinceproject/quince_events/releases/tag/v0.1.7"
         },
         "quince_feature_rank": {
             "repository": "quinceproject/quince_feature_rank",
-            "version": "0.2.0",
-            "package": "https://github.com/quinceproject/quince_feature_rank/releases/download/v0.2.0/quince_feature_rank.zip",
-            "sha256": "3c4718fce19efd1b537b34796e2e10d9c1cd331a06e672409653413db238847d",
-            "notes": "https://github.com/quinceproject/quince_feature_rank/releases/tag/v0.2.0"
+            "version": "0.2.1",
+            "package": "https://github.com/quinceproject/quince_feature_rank/releases/download/v0.2.1/quince_feature_rank.zip",
+            "sha256": "cf4092f42e257b7a3f5b7c72320e6c95a701286f06cbab379c82a134a1d11ffd",
+            "notes": "https://github.com/quinceproject/quince_feature_rank/releases/tag/v0.2.1"
         },
         "quince_gpsr": {
             "repository": "quinceproject/quince_gpsr",
-            "version": "0.1.8",
-            "package": "https://github.com/quinceproject/quince_gpsr/releases/download/v0.1.8/quince_gpsr.zip",
-            "sha256": "2fda528d00162bca44be87f2c7f5c6b2529f50071b173ef473d9fbd83f9b3972",
-            "notes": "https://github.com/quinceproject/quince_gpsr/releases/tag/v0.1.8"
+            "version": "0.1.9",
+            "package": "https://github.com/quinceproject/quince_gpsr/releases/download/v0.1.9/quince_gpsr.zip",
+            "sha256": "80fee931a94196ce3fae5b96b16d09de5425f9c6c4f74e372fbd6418640d202d",
+            "notes": "https://github.com/quinceproject/quince_gpsr/releases/tag/v0.1.9"
         },
         "quince_insight": {
             "repository": "quinceproject/quince_insight",
-            "version": "0.1.16",
-            "package": "https://github.com/quinceproject/quince_insight/releases/download/v0.1.16/quince_insight.zip",
-            "sha256": "1c4b0b95d5ccc5aef10211f9d7814db245aa8422eabfad08c0025e1981f8e4a4",
-            "notes": "https://github.com/quinceproject/quince_insight/releases/tag/v0.1.16"
+            "version": "0.1.17",
+            "package": "https://github.com/quinceproject/quince_insight/releases/download/v0.1.17/quince_insight.zip",
+            "sha256": "d24b58e8565a947b5aeabfdbb1d8dc248ddee53b5029e12e966035a6310d3d31",
+            "notes": "https://github.com/quinceproject/quince_insight/releases/tag/v0.1.17"
         },
         "quince_linkblocks": {
             "repository": "quinceproject/quince_linkblocks",
-            "version": "0.1.4",
-            "package": "https://github.com/quinceproject/quince_linkblocks/releases/download/v0.1.4/quince_linkblocks.zip",
-            "sha256": "e1c87b45a2ac8860faf019071ce1d9954fdb94779941c93dbf71fc952d6a96b0",
-            "notes": "https://github.com/quinceproject/quince_linkblocks/releases/tag/v0.1.4"
+            "version": "0.1.5",
+            "package": "https://github.com/quinceproject/quince_linkblocks/releases/download/v0.1.5/quince_linkblocks.zip",
+            "sha256": "f6d4433014872b4c57536bc91d0d0040fef204b564732a84c907b52da75a4ba3",
+            "notes": "https://github.com/quinceproject/quince_linkblocks/releases/tag/v0.1.5"
         },
         "quince_notifuse": {
             "repository": "quinceproject/quince_notifuse",
-            "version": "0.2.2",
-            "package": "https://github.com/quinceproject/quince_notifuse/releases/download/v0.2.2/quince_notifuse.zip",
-            "sha256": "73662add4e8bc2282c69e5f133bc1e20ca32e0187da54128b5de723e357f1867",
-            "notes": "https://github.com/quinceproject/quince_notifuse/releases/tag/v0.2.2"
+            "version": "0.2.3",
+            "package": "https://github.com/quinceproject/quince_notifuse/releases/download/v0.2.3/quince_notifuse.zip",
+            "sha256": "ac771cc5db7f6d4fc2fc3dc660cf5896038c710734e035659cb660a123121b20",
+            "notes": "https://github.com/quinceproject/quince_notifuse/releases/tag/v0.2.3"
         },
         "quince_offers": {
             "repository": "quinceproject/quince_offers",
-            "version": "0.7.2",
-            "package": "https://github.com/quinceproject/quince_offers/releases/download/v0.7.2/quince_offers.zip",
-            "sha256": "36b2f9c130287a7020b0ea40289e65ba58c01e21f38914bb53134b3c3b537a60",
-            "notes": "https://github.com/quinceproject/quince_offers/releases/tag/v0.7.2"
+            "version": "0.7.3",
+            "package": "https://github.com/quinceproject/quince_offers/releases/download/v0.7.3/quince_offers.zip",
+            "sha256": "a1538e7c68773b9571277bf21ab574864d141d83e108a8ab72cad28f16411041",
+            "notes": "https://github.com/quinceproject/quince_offers/releases/tag/v0.7.3"
         },
         "quince_omnibus": {
             "repository": "quinceproject/quince_omnibus",
-            "version": "0.1.7",
-            "package": "https://github.com/quinceproject/quince_omnibus/releases/download/v0.1.7/quince_omnibus.zip",
-            "sha256": "f9da30d0d3804354b9fa5d3e0aa6d14a0bae2611b3535da6cf81a1ea99c3bc15",
-            "notes": "https://github.com/quinceproject/quince_omnibus/releases/tag/v0.1.7"
+            "version": "0.1.8",
+            "package": "https://github.com/quinceproject/quince_omnibus/releases/download/v0.1.8/quince_omnibus.zip",
+            "sha256": "876fab0ee9b1832521a7f819b530cbafc40d193913b1132985455411f54e7379",
+            "notes": "https://github.com/quinceproject/quince_omnibus/releases/tag/v0.1.8"
         },
         "quince_product_section": {
             "repository": "quinceproject/quince_product_section",
-            "version": "0.1.3",
-            "package": "https://github.com/quinceproject/quince_product_section/releases/download/v0.1.3/quince_product_section.zip",
-            "sha256": "e47998a45f6f342ab74ee713d3b15ec808c3ada1d899d8ebece8157a78c1f967",
-            "notes": "https://github.com/quinceproject/quince_product_section/releases/tag/v0.1.3"
+            "version": "0.1.4",
+            "package": "https://github.com/quinceproject/quince_product_section/releases/download/v0.1.4/quince_product_section.zip",
+            "sha256": "96f0c7891cef71f4c8e9d4adb7c50173ec696e66ff95d1f48620924919f22d7c",
+            "notes": "https://github.com/quinceproject/quince_product_section/releases/tag/v0.1.4"
         },
         "quince_qa": {
             "repository": "quinceproject/quince_qa",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_qa/releases/download/v0.1.6/quince_qa.zip",
-            "sha256": "99b65612917fa33485e6c901975f1ea2d3c2ce6bd5b2a5ca4d17b0a4a899c865",
-            "notes": "https://github.com/quinceproject/quince_qa/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_qa/releases/download/v0.1.7/quince_qa.zip",
+            "sha256": "f8714ed9bf0ea5edd41492d6b4b0619f4b7f065fb0a774c972d821a5de5c7161",
+            "notes": "https://github.com/quinceproject/quince_qa/releases/tag/v0.1.7"
         },
         "quince_recaptcha": {
             "repository": "quinceproject/quince_recaptcha",
-            "version": "0.2.4",
-            "package": "https://github.com/quinceproject/quince_recaptcha/releases/download/v0.2.4/quince_recaptcha.zip",
-            "sha256": "6bb979e6958745476f50166769f572335967b31417f6100e8b75128fc2329a58",
-            "notes": "https://github.com/quinceproject/quince_recaptcha/releases/tag/v0.2.4"
+            "version": "0.2.5",
+            "package": "https://github.com/quinceproject/quince_recaptcha/releases/download/v0.2.5/quince_recaptcha.zip",
+            "sha256": "725759eec7cd0a1e21f67c1a1467f5a5a06913984718aeb2dcf98b293dee42ec",
+            "notes": "https://github.com/quinceproject/quince_recaptcha/releases/tag/v0.2.5"
         },
         "quince_robots": {
             "repository": "quinceproject/quince_robots",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_robots/releases/download/v0.1.6/quince_robots.zip",
-            "sha256": "17c4da08907dfb5e3462107010da144ed1052051cc5e6bcc80c4435b39abd40d",
-            "notes": "https://github.com/quinceproject/quince_robots/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_robots/releases/download/v0.1.7/quince_robots.zip",
+            "sha256": "f7803b30d35673332ef1380d2ad5381d7536e49521a3783ae1ff1b1f06428582",
+            "notes": "https://github.com/quinceproject/quince_robots/releases/tag/v0.1.7"
         },
         "quince_search": {
             "repository": "quinceproject/quince_search",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_search/releases/download/v0.1.6/quince_search.zip",
-            "sha256": "6ce8bb4c32e633d01b6f41a5add39e1b8f761195ddce5a64a720640df4d7144c",
-            "notes": "https://github.com/quinceproject/quince_search/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_search/releases/download/v0.1.7/quince_search.zip",
+            "sha256": "3d674678a5be80790f96f248b97b1cce5e1c4d3a668970ac5101e767d4bd7eee",
+            "notes": "https://github.com/quinceproject/quince_search/releases/tag/v0.1.7"
         },
         "quince_search_score": {
             "repository": "quinceproject/quince_search_score",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_search_score/releases/download/v0.1.6/quince_search_score.zip",
-            "sha256": "de31a92aa8f4f1d7dbc2d026d435e3ffdb83dd117447552414ddd3c5b6c8df87",
-            "notes": "https://github.com/quinceproject/quince_search_score/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_search_score/releases/download/v0.1.7/quince_search_score.zip",
+            "sha256": "044cc5fd1b44a14afa9fe933bb030ee0991a8df38dfb696024f978b99b92775b",
+            "notes": "https://github.com/quinceproject/quince_search_score/releases/tag/v0.1.7"
         },
         "quince_slider": {
             "repository": "quinceproject/quince_slider",
-            "version": "0.1.6",
-            "package": "https://github.com/quinceproject/quince_slider/releases/download/v0.1.6/quince_slider.zip",
-            "sha256": "c3b6c95b906a5f9bf9af16f9f94501d3dd9ba00060a0d819a1b578e5437d7a61",
-            "notes": "https://github.com/quinceproject/quince_slider/releases/tag/v0.1.6"
+            "version": "0.1.7",
+            "package": "https://github.com/quinceproject/quince_slider/releases/download/v0.1.7/quince_slider.zip",
+            "sha256": "d48cbbaf0d3048c928bd2d36fc3d61a70392a01fd6dd3dfbac27e55f24dff18a",
+            "notes": "https://github.com/quinceproject/quince_slider/releases/tag/v0.1.7"
         },
         "quince_withdrawal": {
             "repository": "quinceproject/quince_withdrawal",
-            "version": "0.2.9",
-            "package": "https://github.com/quinceproject/quince_withdrawal/releases/download/v0.2.9/quince_withdrawal.zip",
-            "sha256": "bcabdc20b13f9f0968e370b97b954834763827fd30d4c87dc7b8ded2ffb625fe",
-            "notes": "https://github.com/quinceproject/quince_withdrawal/releases/tag/v0.2.9"
+            "version": "0.2.10",
+            "package": "https://github.com/quinceproject/quince_withdrawal/releases/download/v0.2.10/quince_withdrawal.zip",
+            "sha256": "13792c3548555b4be47d20aea827d09e2cab8e6fe57951da032195ffea729c83",
+            "notes": "https://github.com/quinceproject/quince_withdrawal/releases/tag/v0.2.10"
         }
     },
     "themes": {
         "quince": {
             "repository": "quinceproject/quince",
-            "version": "0.1.81",
-            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.81/quince.zip",
-            "sha256": "1f2f01e3ec0728d401062d56a1fef124d64a493325f23ed1d9fc6f5c4f176f48",
-            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.81"
+            "version": "0.1.82",
+            "package": "https://github.com/quinceproject/quince/releases/download/v0.1.82/quince.zip",
+            "sha256": "fdc9255345bb85f0360bb9db5eb98c3f8744edcab577f1944bbf904728eb3500",
+            "notes": "https://github.com/quinceproject/quince/releases/tag/v0.1.82"
         }
     }
 }
