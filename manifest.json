@@ -1,6 +1,6 @@
 {
     "robots": {
-        "updated": "2026-12-07",
+        "updated": "2026-12-10",
         "source": "https://github.com/ai-robots-txt/ai.robots.txt",
         "bots": {
             "addsearchbot": {
@@ -2014,6 +2014,17 @@
                 "docs_url": "https://sofya.co",
                 "verify_host": "",
                 "respects": "yes",
+                "default_policy": "allow"
+            },
+            "sunrisetranscriptionreach": {
+                "token": "SunriseTranscriptionReach",
+                "label": "SunriseTranscriptionReach",
+                "vendor": "Sunrise Transcription",
+                "category": "other",
+                "description": "Scrapes data for AI training",
+                "docs_url": "https://www.sunrisetranscription.com/",
+                "verify_host": "",
+                "respects": "unclear",
                 "default_policy": "allow"
             },
             "tavilybot": {
