@@ -2779,6 +2779,24 @@
             }
         },
         "quinceproject/insight": {
+            "0.1.16": {
+                "name": "quinceproject/insight",
+                "version": "0.1.16",
+                "type": "prestashop-module",
+                "license": [],
+                "homepage": "https://github.com/quinceproject/quince_insight",
+                "require": {
+                    "composer/installers": "^2.0"
+                },
+                "extra": {
+                    "installer-name": "quince_insight"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://github.com/quinceproject/quince_insight/releases/download/v0.1.16/quince_insight.zip"
+                },
+                "time": "2026-12-10T12:11:05Z"
+            },
             "0.1.15": {
                 "name": "quinceproject/insight",
                 "version": "0.1.15",
@@ -3982,7 +4000,7 @@
                     "quinceproject/theme": "*",
                     "quinceproject/withdrawal": "*"
                 },
-                "time": "2026-12-10T08:50:43Z"
+                "time": "2026-12-10T12:11:05Z"
             }
         },
         "quinceproject/recaptcha": {
