@@ -2330,10 +2330,10 @@
         },
         "quince_engine": {
             "repository": "quinceproject/quince_engine",
-            "version": "0.10.40",
-            "package": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.40/quince_engine.zip",
-            "sha256": "4eeeb57f0fad751b6dcf231bdf8adb7090a9799814474fd459b3254fb7754267",
-            "notes": "https://github.com/quinceproject/quince_engine/releases/tag/v0.10.40"
+            "version": "0.10.41",
+            "package": "https://github.com/quinceproject/quince_engine/releases/download/v0.10.41/quince_engine.zip",
+            "sha256": "1c1c3853aae0bca64a6d1fdfb74b293a386e1c5ebc71ae0c394e306cba384b44",
+            "notes": "https://github.com/quinceproject/quince_engine/releases/tag/v0.10.41"
         },
         "quince_events": {
             "repository": "quinceproject/quince_events",
